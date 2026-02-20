@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meuladomistico - Social</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <video autoplay muted loop id="bg-video">
+    <source src="fundo.mp4" type="video/mp4">
+</video>
+
+    <div class="container">
+        <h1>Nara | Umbanda</h1>
+        <p>Cartomante • Mentora Espiritual • Professora de Baralho Cigano</p>
+        <img src="foto.jpg" alt="Minha Foto" class="minha-foto">
+
+        <div class="redes">
+
+    <a href="https://instagram.com/meuladomistico" target="_blank" class="instagram">
+        <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+
+    <a href="https://youtube.com/@meuladomistico6222" target="_blank" class="youtube">
+        <i class="fa-brands fa-youtube"></i> Youtube
+    </a>
+
+    <a href="https://tiktok.com/@meuladomistico" target="_blank" class="tiktok">
+    <i class="fa-brands fa-tiktok"></i> TikTok
+</a>
+
+    <a href="https://tiktok.com/@meuladomistico" target="_blank" class="telegram">
+    <i class="fa-brands fa-telegram"></i> Telegram
+</a>
+
+<a href="https://wa.me/5521979788216" target="_blank" class="whatsapp">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+</a>
+
+<p class="views">👁️ <span id="contador">100</span> </p>
+
+<button onclick="toggleMusica()" class="botao-musica" id="musicBtn">
+    🎵 Play na Música!
+</button>
+
+
+<audio id="bg-music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    var musica = document.getElementById("bg-music");
+
+    function toggleMusica() {
+        if (musica.paused) {
+            musica.play();
+        } else {
+            musica.pause();
+        }
+    }
+</script>
+
+<script>
+    var musica = document.getElementById("bg-music");
+    var btn = document.getElementById("musicBtn");
+
+    function toggleMusica() {
+        if (musica.paused) {
+            musica.play();
+            btn.innerHTML = "🎵 Música Tocando...";
+        } else {
+            musica.pause();
+            btn.innerHTML = "▶️ Música Desligada";
+        }
+    }
+</script>
+
+</div>
+    </div>
+</body>
+</html>
